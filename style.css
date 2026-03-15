@@ -1,0 +1,113 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+background:#a435f0;
+color:white;
+}
+
+.logo{
+font-size:24px;
+}
+
+.search{
+padding:8px;
+width:300px;
+border:none;
+border-radius:5px;
+}
+
+.nav-links a{
+margin-left:15px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+/* Menu */
+
+.menu{
+background:#ffd700;
+text-align:center;
+padding:10px;
+}
+
+.menu a{
+margin:15px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+/* Sections */
+
+.section{
+padding:30px;
+background:white;
+margin:20px;
+border-radius:10px;
+}
+
+/* Courses */
+
+.courses{
+display:flex;
+gap:20px;
+}
+
+.course-card{
+background:#e8f0ff;
+padding:10px;
+border-radius:10px;
+width:220px;
+text-align:center;
+transition:0.3s;
+}
+
+.course-card img{
+width:100%;
+height:130px;
+object-fit:cover;
+border-radius:6px;
+}
+
+.course-card:hover{
+transform:scale(1.05);
+background:#d4e2ff;
+}
+
+/* Topics */
+
+.topics{
+background:#d1ffd6;
+padding:30px;
+text-align:center;
+margin:20px;
+border-radius:10px;
+}
+
+.topics input{
+padding:10px;
+width:250px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+/* Footer */
+
+.footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:20px;
+}
